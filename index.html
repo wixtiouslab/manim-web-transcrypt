@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101119"><meta name="description" content="A playful little physics sandbox. Drop in, make a mess, and watch it all bounce.">
+  <title>Playground — a little physics sandbox</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#" aria-label="Playground home"><span class="brand-icon">✳</span><span>playground<span class="brand-dot">.</span></span></a><div class="top-right"><span class="top-label">A LITTLE EXPERIMENT IN MOTION</span><span class="live"><i></i> LIVE SANDBOX</span></div></header>
+  <main>
+    <div class="intro"><div><div class="eyebrow"><span>✦</span> YOUR INTERACTIVE PLAY SPACE</div><h1>Let's make some <em>moves.</em></h1><p>A little gravity, a little chaos, a lot of fun. Make it yours.</p></div><div class="intro-stamp"><span>MADE FOR</span><strong>curious minds <span>↗</span></strong></div></div>
+    <div class="workspace">
+      <section class="stage-card" aria-label="Physics sandbox"><div class="stage-top"><div class="stage-title"><span class="window-dots"><i></i><i></i><i></i></span><span>THE PLAYGROUND</span></div><div class="stage-status"><span class="status-dot"></span><span id="stageStatus">SIMULATION RUNNING</span></div></div>
+        <div class="canvas-wrap" id="canvasWrap"><canvas id="canvas" aria-label="Interactive physics canvas. Click or tap to add a ball."></canvas><div class="canvas-hint" id="hint"><span class="hint-icon">✳</span><strong>Go on, make a little chaos.</strong><span>Click or tap anywhere to add a ball</span></div><div class="canvas-footer"><span><span class="tiny-cross">✣</span> CLICK ANYWHERE TO ADD A BALL</span><span id="canvasCount">0 BALLS IN PLAY</span></div></div>
+        <div class="stage-bottom"><div class="bottom-copy"><span class="spark">✳</span><span>Every action has a reaction.<br><strong>Make yours interesting.</strong></span></div><div class="transport"><button id="pauseBtn" class="button secondary" type="button"><span id="pauseIcon">Ⅱ</span> <span id="pauseText">Pause</span></button><button id="clearBtn" class="button clear" type="button"><span>↻</span> Clear all</button></div></div>
+      </section>
+      <aside class="controls"><div class="panel-head"><div><div class="eyebrow small">MAKE IT YOURS</div><h2>The controls<span>.</span></h2></div><div class="control-icon">⌘</div></div><p class="panel-desc">A few knobs, endless possibilities.</p><div class="rule"></div>
+        <div class="control"><div class="control-label"><label for="gravity">Gravity</label><output id="gravityValue">0.5</output></div><p>What goes up, must come down.</p><input id="gravity" type="range" min="0" max="1.5" step="0.1" value="0.5"><div class="range-ends"><span>FLOATY</span><span>HEAVY</span></div></div>
+        <div class="control"><div class="control-label"><label for="size">Ball size</label><output id="sizeValue">Medium</output></div><p>Little guys or big personalities?</p><input id="size" type="range" min="10" max="38" step="1" value="23"><div class="range-ends"><span>SMALL</span><span>BIG</span></div></div>
+        <div class="control"><div class="control-label"><label for="speed">Speed</label><output id="speedValue">1.0×</output></div><p>Set the pace of the playground.</p><input id="speed" type="range" min="0.25" max="2" step="0.25" value="1"><div class="range-ends"><span>CHILL</span><span>ZOOM</span></div></div>
+        <div class="control ball-control"><div class="control-label"><label for="count">Number of balls</label><output id="countValue">8</output></div><p>More friends, more fun.</p><input id="count" type="range" min="0" max="50" step="1" value="8"><div class="range-ends"><span>0 BALLS</span><span>50 BALLS</span></div></div>
+        <div class="panel-tip"><span>✦</span><p><strong>A little tip</strong><br>Tap anywhere in the playground to add more balls into the mix.</p></div>
+      </aside>
+    </div><footer><span>PLAYGROUND <span class="footer-star">✳</span> A LITTLE SPACE TO PLAY</span><span>NO RULES. JUST PHYSICS. <b>✦</b></span></footer>
+  </main><script src="script.js"></script>
+</body></html>
